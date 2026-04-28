@@ -1,6 +1,8 @@
-# LFNW 2026 Conference Map
+# The Latest in Open Source Maps — LFNW 2026
 
-Interactive map for [Linux Fest Northwest 2026](https://linuxfestnorthwest.org/) in Bellingham, WA.
+Talk resources for *The Latest in Open Source Maps* by Stephanie May and Matthew Whilden, presented at [LinuxFest Northwest 2026](https://linuxfestnorthwest.org/), April 25, 2026, Bellingham WA.
+
+**Published at:** <https://mizmay.github.io/LinuxFestNorthwest2026/>
 
 ## Features
 
@@ -20,7 +22,9 @@ Interactive map for [Linux Fest Northwest 2026](https://linuxfestnorthwest.org/)
 
 | File | Description |
 |------|-------------|
-| `index.html` | Map page |
+| `index.html` | Conference map |
+| `GLOSSARY.md` | Alphabetized reference links |
+| `The Latest in Open Source Maps.pdf` | Slide deck |
 | `conference_locations.geojson` | Point features for all conference/social venues |
 | `Friday_Stroll.geojson` | Line feature for the Friday Stroll route |
 | `osm-bright-style_college_added.json` | MapLibre style (OSM Bright + college layer) |

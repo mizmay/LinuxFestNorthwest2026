@@ -96,6 +96,21 @@
         .marker-popup a { color: #2980b9; text-decoration: none; font-size: 11px; border: none; }
         .marker-popup a:hover { text-decoration: underline; }
 
+            .talk-nav {
+            max-width: 900px;
+            margin: 24px auto 0;
+            padding: 0 20px;
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+        }
+        .talk-nav a {
+            color: #3e7f9e;
+            text-decoration: none;
+        }
+        .talk-nav a:hover { text-decoration: underline; }
+        .talk-nav .sep { color: #bbb; }
+
         @media (max-width: 600px) {
             .map-card { padding: 0; }
             .map-card-inner { border-radius: 0; }
@@ -107,6 +122,14 @@
     </style>
 </head>
 <body>
+
+<nav class="talk-nav">
+    <a href="The Latest in Open Source Maps.pdf">Presentation Slides: The Latest in Open Source Maps, LinuxFest Northwest 2026</a>
+    <span class="sep">|</span>
+    <a href="https://github.com/mizmay/LinuxFestNorthwest2026/blob/main/GLOSSARY.md">Glossary</a>
+    <span class="sep">|</span>
+    <a href="https://github.com/mizmay/LinuxFestNorthwest2026">Source</a>
+</nav>
 
 <div class="page-header">
     <h1>LFNW 2026 Conference Map</h1>
