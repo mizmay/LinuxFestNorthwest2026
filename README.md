@@ -30,19 +30,10 @@ Talk resources for *The Latest in Open Source Maps* by Stephanie May and Matthew
 | `osm-bright-style_college_added.json` | MapLibre style (OSM Bright + college layer) |
 | `*.qmd` | QGIS layer metadata |
 
-## More! Matthew Whilden's Demos
+## Bonus! Matthew Whilden's Demos
 
 - [LFNW 2026 Demos](https://github.com/watmildon/open-source-maps-demo-lfnw26): single-pin starter map and Bellingham Survey Needs map
 - [lighthouse-map-libre](https://github.com/watmildon/lighthouse-map-libre): map of lighthouses in OpenStreetMap
 - [TIGERMap](https://github.com/watmildon/TIGERMap): US TIGER data map
 - [Lampioni](https://github.com/watmildon/Lampioni): street lights in Italy
 - [School Mascot Map](https://github.com/watmildon/HighSchoolMascotMap): high school mascot map
-
-## Local Development
-
-Requires a local HTTP server (tiles and GeoJSON load via `fetch`):
-
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000
-```
